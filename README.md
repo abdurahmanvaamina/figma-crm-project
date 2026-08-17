@@ -1,4 +1,4 @@
-# figma-crm-project
+# ecostyle-crm-business-analysis 
 CRM İmplementation project for EcoStyle Azerbaijan Sustainable Fashion 
 README.md
 ### EcoStyle Azerbaijan — CRM Implementation Project
